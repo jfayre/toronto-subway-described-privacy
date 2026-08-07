@@ -1,82 +1,121 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Toronto Subway Described</title>
-<style>
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    max-width: 40rem;
-    margin: 2rem auto;
-    padding: 0 1.25rem;
-    line-height: 1.6;
-    color: #1a1a1a;
-  }
-  h1 { font-size: 1.5rem; }
-  h2 { font-size: 1.15rem; margin-top: 2rem; }
-  .updated { color: #555; font-size: 0.9rem; }
-  ul { padding-left: 1.25rem; }
-  a { color: #0645ad; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #121212; color: #e6e6e6; }
-    .updated { color: #aaa; }
-    a { color: #6cb2eb; }
-  }
-</style>
+<title>Support — Toronto Subway Described</title>
+<meta name="description" content="Support and frequently asked questions for Toronto Subway Described, an accessible guide to TTC subway stations.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Privacy Policy — Toronto Subway Described</h1>
-  <p class="updated">Last updated: July 26, 2026</p>
+<a class="skip" href="#main">Skip to main content</a>
 
-  <p>
-    Toronto Subway Described is an iOS app that provides accessibility
-    information for Toronto subway stations — entrances, elevators,
-    escalators, platform layouts, and similar details — so that blind and
-    low-vision riders can access this information easily, including with
-    VoiceOver.
-  </p>
+<header>
+  <h1>Toronto Subway Described</h1>
+  <p class="tagline">An accessible guide to TTC subway stations.</p>
+</header>
 
-  <h2>What this app does not do</h2>
+<nav aria-label="Site">
   <ul>
-    <li>No account creation or sign-in</li>
-    <li>No advertising or ad tracking</li>
-    <li>No analytics that identify you</li>
-    <li>No collection of your location</li>
-    <li>No selling or sharing of any data with third parties</li>
+    <li><a href="index.html" aria-current="page">Support</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
   </ul>
+</nav>
 
-  <h2>Station descriptions</h2>
-  <p>
-    Station accessibility descriptions are fetched from a backend database
-    (Google Firebase/Firestore) that we maintain. This is reference content
-    about subway stations — it is not data about you.
-  </p>
+<main id="main">
 
-  <h2>Notes you write</h2>
-  <p>
-    If you add your own personal notes about a station, those notes are
-    stored only on your device. They are never transmitted anywhere and we
-    never have access to them.
-  </p>
+  <section aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <p>
+      Questions, problems, or suggestions are welcome — including corrections to
+      station information.
+    </p>
+    <p class="contact-email">
+      <a href="mailto:torontosubwaydescribed@fastmail.ca">torontosubwaydescribed@fastmail.ca</a>
+    </p>
+    <p>
+      It helps to include your app version, which is shown at the bottom of the
+      Settings screen in the app. Emailing through
+      <strong>Settings &rarr; Email Support</strong> fills that in for you.
+    </p>
+  </section>
 
-  <h2>Diagnostics</h2>
-  <p>
-    The Firebase SDK used to fetch station data may, by default, collect a
-    non-identifying "Firebase user agent" value (device type, OS version,
-    and app version) for basic app-functionality diagnostics. This value is
-    never linked to you or your specific device.
-  </p>
+  <section aria-labelledby="faq">
+    <h2 id="faq">Frequently asked questions</h2>
 
-  <h2>Changes to this policy</h2>
-  <p>
-    If this policy changes, the "Last updated" date above will be revised.
-  </p>
+    <h3>What does this app do?</h3>
+    <p>
+      It describes every station on the TTC subway and light rail network:
+      entrances, levels, platform layouts, elevators and escalators, accessible
+      alternatives when an elevator is out, hours, parking, bike facilities, and
+      connecting routes. It is built to be used with VoiceOver.
+    </p>
 
-  <h2>Contact</h2>
+    <h3>Are my notes private?</h3>
+    <p>
+      Yes. Notes are stored on your device and synced through your own iCloud
+      account. They are never sent to us, and we have no way to read them. See
+      the <a href="privacy.html">privacy page</a> for details.
+    </p>
+
+    <h3>How do I get my notes on another device?</h3>
+    <p>
+      Sign in to the same iCloud account on both devices. Notes sync
+      automatically. On a brand-new device they may take a few moments to
+      appear after the first launch.
+    </p>
+
+    <h3>Can I share my notes with someone else?</h3>
+    <p>
+      Yes, in two ways. <strong>Share as Text</strong> sends a readable copy,
+      for someone who just wants to read it. <strong>Export</strong> produces a
+      file the app can import, which merges the notes into the recipient's own.
+      Importing never replaces anything: your notes stay, theirs are added, and
+      anything already present is skipped.
+    </p>
+
+    <h3>A station says its details are unavailable. Why?</h3>
+    <p>
+      Station information is gathered from the TTC's own website. If a page
+      changes or is temporarily unavailable, a station can end up with little or
+      no detail. Please report it — these are worth fixing.
+    </p>
+
+    <h3>I hid a section and want it back.</h3>
+    <p>
+      Sections can be turned back on in <strong>Settings</strong>. There is also
+      a button on any station screen, shown whenever something is hidden, that
+      restores them either everywhere or just for that station.
+    </p>
+
+    <h3>Is the station information official?</h3>
+    <p>
+      No. This app is not affiliated with, endorsed by, or connected to the
+      Toronto Transit Commission. Information is compiled from publicly
+      available TTC sources and may be out of date or incomplete. For service
+      changes, elevator outages, and anything time-sensitive, check
+      <a href="https://www.ttc.ca">ttc.ca</a> directly.
+    </p>
+  </section>
+
+  <section aria-labelledby="accessibility">
+    <h2 id="accessibility">Accessibility</h2>
+    <p>
+      This app is designed for VoiceOver first, not adapted for it afterwards.
+      If something reads poorly, is hard to reach, or behaves unexpectedly with
+      a screen reader, that is a bug worth reporting — please describe what you
+      heard and what you expected.
+    </p>
+  </section>
+
+</main>
+
+<footer>
   <p>
-    Questions about this policy can be sent to
-    <a href="mailto:toronto-subway-describe@fayre.me">toronto-subway-describe@fayre.me</a>.
+    Not affiliated with the Toronto Transit Commission.
+    <a href="privacy.html">Privacy</a>
   </p>
+</footer>
+
 </body>
 </html>
